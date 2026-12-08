@@ -2,6 +2,7 @@ import { Image, View, TouchableOpacity } from "react-native"
 import { styles } from "./styles"
 import { MaterialIcons } from "@expo/vector-icons"
 import { colors } from "@/styles/colors"
+import { Category } from "../components/category"
 
 export default function Index() {
     return (
@@ -14,10 +15,12 @@ export default function Index() {
                 <TouchableOpacity>
 
                     <MaterialIcons name="add" size={32} color={colors.green[300]} />
-                    
+
                 </TouchableOpacity>
 
             </View>
+
+            <Category/>
 
         </View>
 
