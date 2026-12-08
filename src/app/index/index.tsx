@@ -20,7 +20,10 @@ export default function Index() {
 
             </View>
 
-            <Category name="Projeto" icon="code"/>
+            <Category name="Projeto" icon="code" isSelected/>
+            <Category name="Projeto" icon="code" isSelected={false}/>
+            <Category name="Projeto" icon="code" isSelected={false}/>
+            <Category name="Projeto" icon="code" isSelected={false}/>
 
         </View>
 
