@@ -20,7 +20,7 @@ export default function Index() {
 
             </View>
 
-            <Category/>
+            <Category name="Projeto" icon="code"/>
 
         </View>
 
