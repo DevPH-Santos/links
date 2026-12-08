@@ -6,6 +6,12 @@ export const styles = StyleSheet.create({
     title:{
         color: colors.green[900],
         fontSize: 32
+    },
+
+    container:{
+        flex:1,
+        justifyContent: "center",
+        alignItems:"center"
     }
 
 })
