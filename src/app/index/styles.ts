@@ -10,8 +10,20 @@ export const styles = StyleSheet.create({
 
     container:{
         flex:1,
-        justifyContent: "center",
-        alignItems:"center"
+        padding: 24
+    },
+
+    header:{
+        flexDirection: "row",
+        alignItems: "center",
+        justifyContent: "space-between",
+        width: "100%",
+        paddingTop: 24
+    },
+
+    logo:{
+        height: 40,
+        width: 40
     }
 
 })
