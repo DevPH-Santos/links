@@ -18,12 +18,13 @@ export const styles = StyleSheet.create({
         alignItems: "center",
         justifyContent: "space-between",
         width: "100%",
-        paddingTop: 24
+        paddingTop: 24,
+        marginBottom: 36
     },
 
     logo:{
-        height: 40,
-        width: 40
+        height: 32,
+        width: 32
     }
 
 })
