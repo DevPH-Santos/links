@@ -4,6 +4,7 @@ import { MaterialIcons } from "@expo/vector-icons"
 import { colors } from "@/styles/colors"
 import { Category } from "../components/category"
 import { categories } from "@/utils/categories"
+import { Lista } from "../components/lista"
 
 export default function Index() {
     return (
@@ -21,11 +22,7 @@ export default function Index() {
 
             </View>
 
-            <Category name={categories[0].name} icon={categories[0].icon} isSelected/>
-            <Category name={categories[1].name} icon={categories[1].icon} isSelected={false}/>
-            <Category name={categories[2].name} icon={categories[2].icon} isSelected={false}/>
-            <Category name={categories[3].name} icon={categories[3].icon} isSelected={false}/>
-            <Category name={categories[4].name} icon={categories[4].icon} isSelected={false}/>
+            <Lista />
 
         </View>
 

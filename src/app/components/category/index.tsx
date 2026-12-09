@@ -18,7 +18,7 @@ export function Category({ name, icon, isSelected, ...rest }: Props) {
 
         <Pressable style={styles.container} { ...rest }>
 
-            <MaterialIcons name={icon} size={16} color={color} />
+            <MaterialIcons name={icon} size={16} color={color} style={{textAlign: "center"}} />
             <Text style={[styles.name, { color }]}>{name}</Text>
 
         </Pressable>
