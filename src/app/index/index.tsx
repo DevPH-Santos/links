@@ -1,4 +1,4 @@
-import { Image, View, TouchableOpacity } from "react-native"
+import { Image, View, TouchableOpacity, FlatList } from "react-native"
 import { MaterialIcons } from "@expo/vector-icons"
 
 import { styles } from "./styles"
@@ -25,7 +25,21 @@ export default function Index() {
 
             <Lista />
 
-            <Link name="Rocketseat" url="https://app.rocketseat.com.br/jornada/expo-com-react-native-curso-introdutorio/conteudos" onDetails={() => alert("Clicou")}/>
+            <FlatList
+            
+                data={["1", "2", "3", "4", "5"]}
+                keyExtractor={(item) => item}
+                renderItem={() => (
+
+                    <Link name="Rocketseat" url="https://app.rocketseat.com.br/jornada/expo-com-react-native-curso-introdutorio/conteudos" onDetails={() => alert("Clicou")}/>
+
+                )}
+            
+                style={styles.links}
+                contentContainerStyle={styles.linksContent}
+                showsVerticalScrollIndicator={false}
+
+            />
 
         </View>
 

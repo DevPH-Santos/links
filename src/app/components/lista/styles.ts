@@ -4,14 +4,15 @@ export const styles = StyleSheet.create({
 
     container: {
 
-        height: 52,
-        maxHeight: 52
-
+        height: 80,
+        maxHeight: 80,
+        
     },
 
     content: {
         gap: 16,
-        paddingHorizontal: 24
+        paddingHorizontal: 24,
+        paddingBottom: 24,
     },
 
 })

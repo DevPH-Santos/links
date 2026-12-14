@@ -5,7 +5,8 @@ export const styles = StyleSheet.create({
 
     container:{
 
-        width: "100%",
+        flex: 1,
+        width: 120,
         display: "flex",
         flexDirection: "row",
         alignItems: "center",
@@ -17,7 +18,6 @@ export const styles = StyleSheet.create({
     },
 
     name:{
-        width: 60,
         fontSize: 16,
         fontWeight: "600",
     },
