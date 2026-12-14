@@ -1,10 +1,11 @@
 import { Image, View, TouchableOpacity } from "react-native"
-import { styles } from "./styles"
 import { MaterialIcons } from "@expo/vector-icons"
+
+import { styles } from "./styles"
 import { colors } from "@/styles/colors"
-import { Category } from "../components/category"
-import { categories } from "@/utils/categories"
-import { Lista } from "../components/lista"
+
+import { Link } from "@/app/components/link"
+import { Lista } from "@/app/components/lista"
 
 export default function Index() {
     return (
@@ -23,6 +24,8 @@ export default function Index() {
             </View>
 
             <Lista />
+
+            <Link name="Rocketseat" url="https://app.rocketseat.com.br/jornada/expo-com-react-native-curso-introdutorio/conteudos" onDetails={() => alert("Clicou")}/>
 
         </View>
 
