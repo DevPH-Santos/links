@@ -90,4 +90,15 @@ export const styles = StyleSheet.create({
 
     },
 
+    modalFooter:{
+
+        flexDirection: "row",
+        justifyContent: "space-between",
+        marginTop: 32,
+        borderTopWidth: 1,
+        borderTopColor: colors.gray[600],
+        paddingVertical: 14
+
+    }
+
 })

@@ -6,6 +6,7 @@ import { colors } from "@/styles/colors"
 
 import { Link } from "@/app/components/link"
 import { Lista } from "@/app/components/lista"
+import { Option } from "@/app/components/option"
 
 export default function Index() {
     return (
@@ -41,7 +42,7 @@ export default function Index() {
 
             />
 
-            <Modal visible={false}>
+            <Modal transparent visible={true}>
 
                 <View style={styles.modal}>
 
@@ -59,6 +60,13 @@ export default function Index() {
                         <Text style={styles.modalLinkName}>Rocketseat</Text>
 
                         <Text style={styles.modalUrl}>https://app.rocketseat.com.br/jornada/expo-com-react-native-curso-introdutorio/conteudos</Text>
+
+                        <View style={styles.modalFooter}>
+
+                            <Option name="Excluir" icon="delete" variant="secondary"/>
+                            <Option name="Abrir" icon="language"/>
+
+                        </View>
 
                     </View>
 
